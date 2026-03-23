@@ -1,0 +1,32 @@
+# API
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+
+# Config
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.0
+
+# LLM & Embeddings
+openai>=1.20.0
+
+# LlamaIndex
+llama-index>=0.10.0
+llama-index-core>=0.10.0
+llama-index-llms-openai>=0.1.0
+llama-index-embeddings-huggingface>=0.2.0
+llama-index-readers-file>=0.1.0
+
+# Vector DB
+pymilvus>=2.4.0
+
+# Relational DB
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+
+# Utilities
+numpy>=1.26.0
+torch>=2.2.0
+transformers>=4.40.0
+pdfminer.six>=20221105
+pypdf>=4.0.0
